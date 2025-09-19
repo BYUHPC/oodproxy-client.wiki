@@ -6,4 +6,4 @@ Open OnDemand users can access Linux or [Windows desktops](https://github.com/BY
 
 [Windows Instructions](https://github.com/BYUHPC/oodproxy-client/wiki/oodproxy-client-installation-instructions#windows-installation)
 
-Additionally, your institution will need to install and configure an oodproxy server and the associated spank plugins on the nodes in order to enable the client to work.  See the [oodproxy project](https://github.com/BYUHPC/oodproxy) for more information.
+Additionally, your institution will need to install and configure an [oodproxy](https://github.com/BYUHPC/oodproxy) server and the associated [spank plugins](https://github.com/BYUHPC/oodproxy/wiki/spank_oodproxy) on the nodes in order to enable the client to work.  See the [oodproxy project](https://github.com/BYUHPC/oodproxy) for more information.
