@@ -2,7 +2,7 @@
 
 Open OnDemand users can access Linux or [Windows desktops](https://github.com/BYUHPC/7lbd) through a web browser without needing to install any client software. However, **if you want to connect directly from your local computer** using VNC or RDP, you'll need to install the oodproxy client from this repo.  Direct connections via VNC and RDP can be better performance for graphic intensive applications.
 
-## Installation
+## Client Installation
 [Linux Instructions](https://github.com/BYUHPC/oodproxy-client/wiki/Linux-oodproxy-client-installation-instructions#linux-installation)
 
 [Windows Instructions](https://github.com/BYUHPC/oodproxy-client/wiki/Windows-oodproxy-client-installation-instructions#windows-installation)
