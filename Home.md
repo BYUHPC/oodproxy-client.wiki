@@ -8,7 +8,7 @@ Open OnDemand users can access Linux or [Windows desktops](https://github.com/BY
 [Windows Instructions](https://github.com/BYUHPC/oodproxy-client/wiki/Windows-oodproxy-client-installation-instructions#windows-installation)
 
 ## Server required
-Additionally, your institution will need to install and configure an [oodproxy](https://github.com/BYUHPC/oodproxy) server and the associated [spank plugins](https://github.com/BYUHPC/oodproxy/wiki/spank_oodproxy) on the nodes in order to enable the client to work.  See the [oodproxy project](https://github.com/BYUHPC/oodproxy) for more information.
+Your institution will need to install and configure an [oodproxy](https://github.com/BYUHPC/oodproxy) server and the associated [spank plugins](https://github.com/BYUHPC/oodproxy/wiki/spank_oodproxy) on the nodes in order to enable the client to work.  See the [oodproxy project](https://github.com/BYUHPC/oodproxy) for more information.
 
 Installing the oodproxy server and client allows users to use the RDP and TigerVNC buttons on their Open OnDemand jobs for direct access as highlighted below in red.
 
