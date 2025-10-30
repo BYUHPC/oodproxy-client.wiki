@@ -8,11 +8,6 @@
 
 ---
 
-## Linux Installation
-
-
----
-
 ## Windows Installation
 
 To access VNC or RDP desktops directly from Windows, install the following:
