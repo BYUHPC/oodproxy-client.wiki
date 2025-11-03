@@ -10,7 +10,6 @@
 
 ## Linux Installation
 
-> **Coming soon...**
 To access VNC or RDP desktops directly from Linux, install the following:
 
 1. Download the .deb client installer from the [latest Github release](https://github.com/BYUHPC/oodproxy-client/releases/latest/ ) 
