@@ -17,7 +17,7 @@ To access VNC or RDP desktops directly from Linux, install the following:
 ```
 sudo apt install ./package_name.deb
 ```
-- The Linux oodproxy-client depends on a number of other packages that will be included in the install when using apt install, such as socat, gpg, remina, tigervnc, and freerdp.  If some of these packages are not installed, certain features of the oodproxy client will not function.
+- The Linux oodproxy-client depends on a number of other packages that will be included in the install when using apt install, such as socat, gpg, tigervnc, and freerdp.  If some of these packages are not installed, certain features of the oodproxy client will not function.
 - There is no manual configuration necessary for the client.  Each time the oodproxybyu client runs, it uses a configuration file downloaded from the Open OnDemand job and launches a secure connection to the job using VNC or RDP using the information received.  
 
 ---
