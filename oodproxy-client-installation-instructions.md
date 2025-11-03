@@ -1,5 +1,5 @@
 ## Table of Contents
-
+-[Linux Installation](#linux-installation)
 - [Windows Installation](#windows-installation)
   - [Installing Stunnel](#installing-stunnel)
   - [Installing TurboVNC](#installing-turbovnc)
