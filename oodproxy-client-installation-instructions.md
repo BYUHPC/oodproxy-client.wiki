@@ -15,7 +15,7 @@
 To access VNC or RDP desktops directly from Linux, follow these steps.
 
 ### 1. Download the Client Package
-Download the latest `.deb` installer from the [GitHub Releases](../../releases) page.
+Download the latest `.deb` installer from the [GitHub Releases](/../releases) page.
 
 ### 2. Install the Package
 Open a terminal and run:
