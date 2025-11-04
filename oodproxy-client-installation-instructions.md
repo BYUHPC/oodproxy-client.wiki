@@ -21,7 +21,7 @@ Download the latest `.deb` installer from the [GitHub Releases](../releases) pag
 Open a terminal and run:
 
 ```bash
-sudo apt install ./oodproxy-client_x.x.x.deb
+sudo apt install ./oodproxy-client_x.x.x_all.deb
 ```
 
 ### 3. Dependencies
